@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Dashboard de Avarias - Garrafas de Refrigerante</h1>
+    </header>
+
+    <div class="container">
+        <!-- Card 1: Resumo geral -->
+        <div class="card">
+            <h2>Resumo Geral</h2>
+            <p>Total de garrafas detectadas: <span id="total-garrafas">0</span></p>
+            <p>Tipos de avarias: <span id="tipos-avarias">---</span></p>
+        </div>
+
+        <!-- Card 2: Tabela de Detalhes -->
+        <div class="card">
+            <h2>Detalhes das Garrafas</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tipo</th>
+                        <th>Avaria</th>
+                        <th>Confiança</th>
+                        <th>Posição (x,y)</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-garrafas">
+                    <!-- Linhas serão inseridas via JS -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
